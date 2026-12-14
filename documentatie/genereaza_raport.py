@@ -396,8 +396,9 @@ eq('½·C<sub>bulk</sub>·(V<sub>pk</sub><sup>2</sup> − V<sub>dc,min</sub><sup
    'P<sub>in</sub>·(1/(2f) − t<sub>c</sub>)', 'bilant_c')
 P('unde 1/(2f) = 10 ms este semiperioada rețelei redresate, iar t<sub>c</sub> este timpul de conducție al '
   'punții. Pentru t<sub>c</sub> am folosit valoarea estimată uzual în proiectare, <b>t<sub>c</sub> ≈ 3 ms</b>, '
-  'deci condensatorul se descarcă aproximativ 7 ms din fiecare semiperioadă. Vârful tensiunii la 150 VAC, '
-  'scăzând căderea pe cele două diode care conduc în punte, este:')
+  'deci condensatorul se descarcă aproximativ 7 ms din fiecare semiperioadă. Tensiunile de rețea din '
+  'specificație sunt <b>valori efective (RMS)</b>; valoarea de vârf a sinusoidei este de √2 ori mai mare. '
+  'Vârful tensiunii la 150 VAC, scăzând căderea pe cele două diode care conduc în punte, este:')
 eq('V<sub>pk</sub> = √2·V<sub>ac,min</sub> − 2·V<sub>F,punte</sub> = √2·150 − 2·1 = 210,1 V', 'vpk')
 P('Relația ([[eq:bilant_c]]) are două necunoscute, deci una se impune. Am ales o valoare țintă '
   '<b>V<sub>dc,min</sub> = 180 V</b>, ca un compromis. Un minim mai ridicat cere un condensator mai mare. '
@@ -409,7 +410,9 @@ P('Am ales valoarea standard <b>150 µF / 400 V</b>, 105 °C, cu ESR mic. Tensiu
   'minimul tensiunii se recalculează din aceeași relație:')
 eq('V<sub>dc,min</sub> = √(V<sub>pk</sub><sup>2</sup> − 2·P<sub>in</sub>·(1/(2f) − t<sub>c</sub>)/C<sub>bulk</sub>) '
    '= <b>181,5 V</b>', 'vdcmin')
-P('<b>În toate calculele următoare, tensiunea de intrare a convertorului este V<sub>dc,min</sub> = 181,5 V.</b> '
+P('Tensiunea de pe C<sub>bulk</sub>, care oscilează între 210,1 V și 181,5 V, este tensiunea continuă de '
+  'intrare a convertorului. <b>În toate calculele următoare, tensiunea de intrare a convertorului este '
+  'V<sub>dc,min</sub> = 181,5 V.</b> '
   'Rezultatul a fost confirmat prin simulare (Figura [[fig:vale]]): minimul tensiunii pe C<sub>bulk</sub> este '
   '≈ 181 V. În simulare puntea conduce ≈ 1,8 ms, mai puțin decât cei 3 ms estimați. Pe de altă parte, '
   'puterea absorbită reală este mai mică decât cea de calcul (randament 87 % în loc de 80 %), astfel că cele '
@@ -424,20 +427,27 @@ P('La conectarea la rețea condensatorul C<sub>bulk</sub> este descărcat și se
   '<b>NTC de 15 Ω</b> (la rece) în serie cu intrarea. În cazul cel mai defavorabil, cuplarea la vârful tensiunii, '
   'curentul de pornire este:')
 eq('I<sub>inrush</sub> = V<sub>pk,230</sub> / R<sub>NTC</sub> = 323,3 / 15 = 21,6 A &lt; 30 A', 'inrush')
-P('După pornire termistorul se încălzește și rezistența lui scade la ≈ 0,7 Ω, iar pierderile în '
-  'funcționare devin mici (1,2 W, secțiunea [[sec:bilant]]).')
+P('După pornire termistorul se încălzește prin puterea disipată în el de curentul de intrare, iar rezistența '
+  'lui scade la ≈ 0,7 Ω. Pierderile în funcționare devin astfel mici (1,2 W, secțiunea [[sec:bilant]]). '
+  'Termistorul nu este o protecție la descărcări electrostatice (ESD) sau la supratensiuni de impuls, '
+  'fenomene de durată ns…µs care se tratează cu varistoare sau diode TVS; rolul lui este numai limitarea '
+  'curentului de încărcare a lui C<sub>bulk</sub>, de durată de ordinul milisecundelor.')
 
 sub('Siguranța și puntea redresoare', 'punte')
-P('Curentul absorbit din rețea are formă de impulsuri, iar factorul de putere al unui redresor cu '
-  'condensator este de aproximativ 0,6. Curentul efectiv de intrare la tensiunea minimă este:')
+P('Curentul absorbit din rețea are formă de impulsuri: puntea conduce numai t<sub>c</sub> ≈ 3 ms din fiecare '
+  'semiperioadă de 10 ms. Un curent în impulsuri are, pentru aceeași putere, o valoare efectivă mai mare decât '
+  'un curent sinusoidal, de aceea factorul de putere al unui redresor cu condensator este de aproximativ 0,6. '
+  'Curentul efectiv de intrare la tensiunea minimă, din care se aleg siguranța și puntea, este:')
 eq('I<sub>in,rms</sub> = P<sub>in</sub> / (V<sub>ac,min</sub>·FP) = 120 / (150·0,6) = 1,33 A', 'iin')
-P('Valoarea este compatibilă cu siguranța de <b>2,5 AT</b> cerută de specificație. Am ales puntea '
+P('Pentru comparație, cu FP = 1 curentul ar fi fost 120/150 = 0,8 A. Valoarea este compatibilă cu siguranța '
+  'de <b>2,5 AT</b> cerută de specificație (T = lentă, pentru a nu se arde la curentul de pornire). Am ales puntea '
   '<b>GBU4J</b> (4 A / 600 V), cu rezervă atât în curent, cât și în tensiune.')
 
 # ---------------------------------------------------------------- VR
 sec('Tensiunea reflectată și factorul de umplere', 'vr')
 P('Cât timp conduce dioda de ieșire, tensiunea secundarului este transferată în primar, multiplicată cu '
-  'raportul de spire: aceasta este tensiunea reflectată V<sub>R</sub>. MOSFET-ul blocat suportă tensiunea de '
+  'raportul de spire: aceasta este tensiunea reflectată V<sub>R</sub> = n·(V<sub>o</sub> + V<sub>F</sub>). '
+  'MOSFET-ul blocat suportă tensiunea de '
   'intrare plus V<sub>R</sub>, la care se adaugă vârful produs de inductanța de scăpări, limitat de snubber la '
   'aproximativ 1,5·V<sub>R</sub>:')
 eq('V<sub>DS,max</sub> = V<sub>dc,max</sub> + 1,5·V<sub>R</sub>', 'vds')
@@ -445,7 +455,8 @@ P('Alegerea lui V<sub>R</sub> este un compromis. O tensiune reflectată mare per
   'mare și, pentru aceeași putere, un curent de vârf mai mic în primar, dar crește tensiunea pe MOSFET. O '
   'tensiune reflectată mică are efectul invers și, în plus, crește tensiunea inversă pe dioda de ieșire. Am '
   'impus <b>V<sub>R</sub> = 100 V</b>. Din ([[eq:vds]]) rezultă V<sub>DS,max</sub> ≈ 373 + 150 ≈ 523 V, deci '
-  'se poate folosi un <b>MOSFET de 650 V</b> cu rezervă.')
+  'se poate folosi un <b>MOSFET de 650 V</b> cu rezervă (650 V este tensiunea nominală a tranzistorului, '
+  'iar 523 V solicitarea maximă în funcționare).')
 P('Factorul de umplere maxim rezultă din echilibrul volt-secundă pe inductanța primară. În regim permanent, '
   'fluxul care crește cât conduce tranzistorul (sub tensiunea V<sub>dc</sub>) trebuie să scadă la loc cât '
   'conduce dioda (sub tensiunea V<sub>R</sub>):')
@@ -503,7 +514,9 @@ P('Condensatorul ales la [[sec:cbulk]] satisface deci și cerința de hold-up, c
 sec('Curenții și solicitările în tensiune', 'curenti')
 P('Cu L<sub>p</sub> și D cunoscute, formele de undă sunt complet determinate (Figura [[fig:forme]]): '
   'curentul primar este un triunghi care crește de la zero la I<sub>pk</sub> pe durata D·T<sub>sw</sub>, iar '
-  'curentul secundar pornește de la n·I<sub>pk</sub> și scade la zero pe durata D\'·T<sub>sw</sub>. Valorile '
+  'curentul secundar pornește de la n·I<sub>pk</sub> și scade la zero pe durata D\'·T<sub>sw</sub>. Curentul '
+  'secundar de vârf rezultă din conservarea solenației la comutare, N<sub>p</sub>·I<sub>pk</sub> = '
+  'N<sub>s</sub>·I<sub>s,pk</sub> (31·4,14 ≈ 4·32,1 ≈ 128 A). Valorile '
   'efective ale acestor forme triunghiulare sunt:')
 eq('I<sub>p,rms</sub> = I<sub>pk</sub>·√(D/3) ; &nbsp;&nbsp; I<sub>s,pk</sub> = n·I<sub>pk</sub> ; &nbsp;&nbsp; '
    'I<sub>s,rms</sub> = I<sub>s,pk</sub>·√(D\'/3)', 'irms')
@@ -520,16 +533,18 @@ P('Rezultatele sunt adunate în Tabelul [[tab:curenti]]. Mărimile care depind d
   'dimensionează miezul, iar curenții efectivi dimensionează conductoarele, MOSFET-ul, dioda și '
   'condensatoarele</b>.')
 tab([
-    ['Factorul de umplere D / durata demagnetizării D\'', '0,319 / 0,584'],
-    ['D + D\' (trebuie &lt; 1 pentru DCM)', '0,904'],
-    ['Curentul primar: vârf / efectiv / mediu', '4,14 A / 1,35 A / 0,66 A'],
-    ['Raportul de spire n / tensiunea reflectată reală V<sub>R</sub>', '7,75 / 99,2 V'],
-    ['Curentul secundar: vârf / efectiv', '32,1 A / 14,2 A'],
-    ['Componenta alternativă prin condensatoarele de ieșire', '12,0 A'],
-    ['Tensiunea maximă pe MOSFET (373 V + 1,5·V<sub>R</sub>)', '522 V'],
-    ['Tensiunea inversă pe dioda de ieșire', '60 V'],
-], ['Mărime', 'Valoare'], 'Curenții și tensiunile etajului de putere (150 VAC, 90 W).', 'curenti',
-    ['65%', '35%'])
+    ['Factorul de umplere D / durata demagnetizării D\'', '0,319 / 0,584', '([[eq:d]])'],
+    ['D + D\' (trebuie &lt; 1 pentru DCM)', '0,904', '√(L<sub>p</sub>/L<sub>crit</sub>)'],
+    ['Curentul primar: vârf / efectiv / mediu', '4,14 A / 1,35 A / 0,66 A',
+     'I<sub>pk</sub>; I<sub>pk</sub>·√(D/3); I<sub>pk</sub>·D/2'],
+    ['Raportul de spire n / tensiunea reflectată reală V<sub>R</sub>', '7,75 / 99,2 V',
+     'N<sub>p</sub>/N<sub>s</sub>; n·(V<sub>o</sub> + V<sub>F</sub>)'],
+    ['Curentul secundar: vârf / efectiv', '32,1 A / 14,2 A', 'n·I<sub>pk</sub>; I<sub>s,pk</sub>·√(D\'/3)'],
+    ['Componenta alternativă prin condensatoarele de ieșire', '12,0 A', '([[eq:iac]])'],
+    ['Tensiunea maximă pe MOSFET', '522 V', '373 V + 1,5·V<sub>R</sub>'],
+    ['Tensiunea inversă pe dioda de ieșire', '60 V', '([[eq:vinv]])'],
+], ['Mărime', 'Valoare', 'Relația'], 'Curenții și tensiunile etajului de putere (150 VAC, 90 W).', 'curenti',
+    ['48%', '24%', '28%'])
 fig('forme_unda_ideale.png', 'Formele de undă ideale ale curenților în DCM (V<sub>dc</sub> = 181,5 V, '
     'P<sub>in</sub> = 120 W). Intervalul de la sfârșitul perioadei, cu curenți nuli, este timpul mort.', 'forme', 80)
 
@@ -573,7 +588,7 @@ UL('N<sub>s</sub> = 3 ⇒ N<sub>p</sub> = 23 &lt; 27,4: miezul s-ar satura, vari
    'N<sub>s</sub> = 4 ⇒ N<sub>p</sub> = 31 ≥ 27,4: varianta este acceptată.')
 P('Rezultă <b>N<sub>p</sub> = 31, N<sub>s</sub> = 4</b>, deci n = 7,75 și o tensiune reflectată reală '
   'V<sub>R</sub> = 7,75·12,8 = 99,2 V, practic egală cu cea impusă. Înfășurarea auxiliară trebuie să dea '
-  'cel puțin 13 V pentru UC3845. Cu o diodă de 0,7 V sunt necesare 4·13,7/12,8 = 4,3 spire, deci '
+  'cel puțin 13 V pentru UC3845, pe care îl alimentează după pornire (secțiunea [[sec:pornire]]). Cu o diodă de 0,7 V sunt necesare 4·13,7/12,8 = 4,3 spire, deci '
   '<b>N<sub>aux</sub> = 5</b>, din care rezultă V<sub>aux</sub> ≈ 15,3 V.')
 P('Verificarea finală se face cu numărul de spire ales, din ([[eq:b]]):')
 eq('B<sub>pk</sub> = 200·10<sup>−6</sup>·4,14 / (31·1,11·10<sup>−4</sup>) = 0,24 T ; &nbsp;&nbsp; '
@@ -597,12 +612,20 @@ P('La frecvență înaltă curentul nu mai circulă uniform prin secțiunea cond
   'la suprafață, într-un strat de grosime egală cu <b>adâncimea de pătrundere</b>:')
 eq('δ = √(ρ / (π·μ<sub>0</sub>·f<sub>sw</sub>)) = 0,286 mm &nbsp;&nbsp; (cupru la 100 °C, 70 kHz)', 'delta')
 P('Valoarea concordă cu relația aproximativă de la curs, 7,5/√f cm = 0,283 mm. Un conductor rotund mai gros '
-  'de 2δ ≈ 0,57 mm nu este folosit eficient. Pe baza curenților efectivi din Tabelul [[tab:curenti]], am '
-  'ales:')
-UL('<b>primar</b> (1,35 A): două conductoare de 0,5 mm în paralel, J = 3,4 A/mm<sup>2</sup>, 17 spire pe strat;',
-   '<b>secundar</b> (14,2 A): ar fi fost necesare multe fire în paralel, așa că am folosit <b>folie de cupru '
-   '0,2 × 19 mm</b> (J = 3,7 A/mm<sup>2</sup>). Cele 4 spire formează 4 straturi;',
-   '<b>auxiliar</b> (≈ 20 mA): 5 spire de 0,3 mm.')
+  'de 2δ ≈ 0,57 mm nu este folosit eficient, deoarece zona lui centrală practic nu conduce. Când este nevoie '
+  'de o secțiune mai mare, se folosesc mai multe conductoare subțiri în paralel. Secțiunea se alege din '
+  'curentul efectiv, pentru o densitate de curent J ≈ 3…4 A/mm<sup>2</sup>:')
+eq('J = I<sub>rms</sub> / (n<sub>f</sub>·π·d<sup>2</sup>/4)', 'j')
+P('unde n<sub>f</sub> este numărul de conductoare în paralel și d diametrul lor. Pe baza curenților efectivi '
+  'din Tabelul [[tab:curenti]], am ales:')
+UL('<b>primar</b> (1,35 A): două conductoare de cupru emailat de 0,5 mm în paralel (0,5 mm &lt; 2δ), cu secțiunea '
+   '2·0,196 = 0,39 mm<sup>2</sup>, deci J = 1,35/0,39 = 3,4 A/mm<sup>2</sup>; 17 spire pe strat;',
+   '<b>secundar</b> (14,2 A): secțiunea necesară este ≈ 3,8 mm<sup>2</sup>, adică aproximativ 20 de conductoare '
+   'de 0,5 mm în paralel, greu de bobinat. Am folosit de aceea <b>folie de cupru 0,2 × 19 mm</b> '
+   '(3,8 mm<sup>2</sup>, J = 3,7 A/mm<sup>2</sup>). Grosimea de 0,2 mm este mai mică decât δ, deci folia conduce '
+   'pe toată secțiunea, iar lățimea de 19 mm corespunde lățimii utile a carcasei. Cele 4 spire formează 4 straturi;',
+   '<b>auxiliar</b> (≈ 20 mA): 5 spire de 0,3 mm; secțiunea este aleasă din considerente mecanice, curentul '
+   'fiind neglijabil.')
 P('Pentru izolația întărită dintre primar și secundar (4240 Vdc) am prevăzut trei straturi de bandă poliester '
   'și margini de 3 mm la capetele carcasei. Înfășurările ocupă 2,74 mm din cei 6,1 mm disponibili în '
   'fereastră.')
@@ -610,7 +633,9 @@ P('Pentru izolația întărită dintre primar și secundar (4240 Vdc) am prevăz
 sub('Pierderile în cupru (metoda Dowell)', 'dowell')
 P('Pe lângă efectul pelicular, într-o înfășurare cu mai multe straturi apare <b>efectul de proximitate</b>: '
   'câmpul magnetic produs de straturile vecine induce curenți turbionari în fiecare strat. Pierderile reale '
-  'pot depăși cu mult valoarea R<sub>dc</sub>·I<sup>2</sup>. Pentru calculul lor am folosit metoda Dowell [3], '
+  'pot depăși cu mult valoarea R<sub>dc</sub>·I<sup>2</sup>. Metoda Dowell [3] exprimă aceste pierderi prin '
+  'factorul F<sub>R</sub> = R<sub>ac</sub>/R<sub>dc</sub>, în funcție de grosimea stratului raportată la δ și '
+  'de numărul de straturi. Pentru calculul lor am folosit metoda Dowell, '
   'în forma de la curs. Pierderile într-un strat cu n<sub>l</sub> spire, aflat între tensiunile magnetice '
   'U<sub>a</sub> și U<sub>b</sub> de pe cele două fețe ale sale, sunt:')
 eq('P = (R<sub>dc</sub> / n<sub>l</sub><sup>2</sup>)·φ·[(|U<sub>a</sub>|<sup>2</sup> + |U<sub>b</sub>|<sup>2</sup>)·'
@@ -631,7 +656,9 @@ P('Profilul tensiunii magnetice depinde de ordinea înfășurărilor. Particular
   '<b>primarul și secundarul nu conduc simultan</b>, deci câmpurile lor nu se compensează ca la un '
   'transformator obișnuit. Am comparat două variante (Figura [[fig:mmf]]): A, cu primarul complet sub '
   'secundar, și B, întrețesută, cu jumătate din primar sub secundar și jumătate deasupra (P/2–S–P/2). În '
-  'varianta B tensiunea magnetică maximă se reduce la jumătate.')
+  'varianta B tensiunea magnetică maximă se reduce la jumătate. Deoarece pierderile prin proximitate cresc '
+  'cu pătratul tensiunii magnetice de pe fețele stratului, înjumătățirea ei reduce pierderile din straturile '
+  'cele mai solicitate de aproximativ patru ori (2<sup>2</sup> față de 4<sup>2</sup> pentru patru straturi).')
 fig('profil_mmf.png', 'Distribuția tensiunii magnetice pe straturi la sfârșitul conducției (curent doar în '
     'primar) și la începutul demagnetizării (curent doar în secundar): A – neîntrețesut, B – întrețesut '
     'P/2–S–P/2.', 'mmf', 90)
