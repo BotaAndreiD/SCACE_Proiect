@@ -1,0 +1,7 @@
+*.raw
+*.log
+*.fft
+*.op.raw
+*.net
+*.asv
+*.autosave

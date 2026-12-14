@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1359" height="782" viewBox="0 0 1359 782"><rect width="1359" height="782" fill="white"/><text x="70" y="30" font-family="DejaVu Sans, Arial" font-size="16" text-anchor="start" fill="#222" font-weight="bold">Plasarea componentelor - vedere de sus (scara 1:1, cote in mm)</text>
+<text x="70" y="52" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">Placa FR4 2 straturi, 1.6 mm, Cu 70 um, 127 x 76 mm; albastru = primar, portocaliu = secundar</text>
+<rect x="70.0" y="80.0" width="889.0" height="532.0" rx="0" fill="#2e7d32" stroke="#14421a" stroke-width="2"/>
+<rect x="74.2" y="84.2" width="880.6" height="523.6" rx="0" fill="#3c9a43" stroke="none" stroke-width="1.4"/>
+<rect x="77.0" y="87.0" width="511.0" height="518.0" rx="0" fill="#dbe8f7" stroke="none" stroke-width="1.4"/>
+<rect x="644.0" y="87.0" width="308.0" height="518.0" rx="0" fill="#fbe3d3" stroke="none" stroke-width="1.4"/>
+<polygon points="588.0,87.0 644.0,87.0 644.0,605.0 588.0,605.0" fill="#ffffff" fill-opacity="0.85" stroke="#999" stroke-width="1"/>
+<rect x="609.0" y="430.0" width="14.0" height="154.0" rx="0" fill="#111" stroke="none" stroke-width="1.4"/>
+<text x="616.0" y="409.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">fanta 2 mm</text>
+<text x="616.0" y="304.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="#222" font-weight="bold">8 mm</text>
+<text x="616.0" y="332.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">izolatie</text>
+<text x="616.0" y="356.5" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">intarita</text>
+<circle cx="98.0" cy="108.0" r="11.200000000000001" fill="white" stroke="#111" stroke-width="1.4"/>
+<circle cx="98.0" cy="108.0" r="22.400000000000002" fill="none" stroke="#999" stroke-width="0.8"/>
+<circle cx="931.0" cy="108.0" r="11.200000000000001" fill="white" stroke="#111" stroke-width="1.4"/>
+<circle cx="931.0" cy="108.0" r="22.400000000000002" fill="none" stroke="#999" stroke-width="0.8"/>
+<circle cx="98.0" cy="584.0" r="11.200000000000001" fill="white" stroke="#111" stroke-width="1.4"/>
+<circle cx="98.0" cy="584.0" r="22.400000000000002" fill="none" stroke="#999" stroke-width="0.8"/>
+<circle cx="931.0" cy="584.0" r="11.200000000000001" fill="white" stroke="#111" stroke-width="1.4"/>
+<circle cx="931.0" cy="584.0" r="22.400000000000002" fill="none" stroke="#999" stroke-width="0.8"/>
+<rect x="91.0" y="143.0" width="84.0" height="66.5" rx="0" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="133.0" y="185.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="#222" font-weight="bold">J1</text>
+<text x="133.0" y="234.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">B3P-VH</text>
+<rect x="91.0" y="262.0" width="63.0" height="168.0" rx="0" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="122.5" y="346.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="#222" font-weight="bold">F1</text>
+<text x="122.5" y="374.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">5x20</text>
+<circle cx="133.0" cy="486.0" r="35.0" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="133.0" y="493.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#222" font-weight="bold">NTC1</text>
+<rect x="189.0" y="255.0" width="31.5" height="154.0" rx="0" fill="#555" stroke="#111" stroke-width="1.4"/>
+<text x="203.0" y="437.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="#222" font-weight="bold">BR1</text>
+<circle cx="301.0" cy="486.0" r="87.5" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="301.0" y="479.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="white" font-weight="bold">Cbulk</text>
+<text x="301.0" y="507.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="white" font-weight="normal">150u/400V</text>
+<text x="301.0" y="531.5" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="white" font-weight="normal">25x30</text>
+<rect x="259.0" y="108.0" width="210.0" height="91.0" rx="0" fill="#c9c9c9" stroke="#111" stroke-width="1.4"/>
+<text x="364.0" y="150.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">radiator HS1 (Q1)</text>
+<rect x="322.0" y="188.5" width="70.0" height="31.5" rx="0" fill="#222" stroke="#111" stroke-width="1.4"/>
+<text x="357.0" y="248.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="#222" font-weight="bold">Q1</text>
+<rect x="420.0" y="234.0" width="126.0" height="35.0" rx="0" fill="#e8e2c8" stroke="#111" stroke-width="1.4"/>
+<text x="483.0" y="260.6" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">Rsn 5 W</text>
+<rect x="420.0" y="283.0" width="91.0" height="35.0" rx="0" fill="#d8c25e" stroke="#111" stroke-width="1.4"/>
+<text x="465.5" y="308.20000000000005" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">Csn</text>
+<rect x="518.0" y="286.5" width="42.0" height="21.0" rx="0" fill="#333" stroke="#111" stroke-width="1.4"/>
+<text x="539.0" y="339.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">Dsn</text>
+<rect x="399.0" y="346.0" width="35.0" height="17.5" rx="0" fill="#555" stroke="#111" stroke-width="1.4"/>
+<text x="416.5" y="388.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">Rs</text>
+<rect x="406.0" y="444.0" width="63.0" height="42.0" rx="0" fill="#111" stroke="#111" stroke-width="1.4"/>
+<text x="437.5" y="472.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">U1</text>
+<text x="437.5" y="521.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">UC3845</text>
+<circle cx="504.0" cy="430.0" r="21.0" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="504.0" y="437.0" font-family="DejaVu Sans, Arial" font-size="7" text-anchor="middle" fill="white" font-weight="normal">Cvcc</text>
+<rect x="378.0" y="528.0" width="21.0" height="11.200000000000001" rx="0" fill="#c9a37a" stroke="#111" stroke-width="0.8"/>
+<rect x="406.0" y="542.0" width="21.0" height="11.200000000000001" rx="0" fill="#c9a37a" stroke="#111" stroke-width="0.8"/>
+<rect x="434.0" y="542.0" width="21.0" height="11.200000000000001" rx="0" fill="#c9a37a" stroke="#111" stroke-width="0.8"/>
+<rect x="462.0" y="542.0" width="21.0" height="11.200000000000001" rx="0" fill="#c9a37a" stroke="#111" stroke-width="0.8"/>
+<rect x="490.0" y="528.0" width="21.0" height="11.200000000000001" rx="0" fill="#c9a37a" stroke="#111" stroke-width="0.8"/>
+<text x="434.0" y="577.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">RT, CT, R4, R5, C2, Rf, Cf</text>
+<rect x="518.0" y="500.0" width="42.0" height="28.0" rx="0" fill="#c9a37a" stroke="#111" stroke-width="1.4"/>
+<text x="539.0" y="552.5" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="normal">Rstart</text>
+<rect x="476.0" y="311.0" width="266.0" height="224.0" rx="0" fill="#f2d36b" stroke="#111" stroke-width="1.6"/>
+<rect x="511.0" y="332.0" width="196.0" height="182.0" rx="0" fill="#7a7a7a" stroke="#111" stroke-width="1.4"/>
+<text x="609.0" y="416.0" font-family="DejaVu Sans, Arial" font-size="12" text-anchor="middle" fill="white" font-weight="bold">T1</text>
+<text x="609.0" y="451.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="normal">ER35/3C90</text>
+<text x="609.0" y="479.0" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="white" font-weight="normal">carcasa orizontala</text>
+<rect x="591.5" y="542.0" width="49.0" height="42.0" rx="0" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="616.0" y="573.5" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="bold">U2</text>
+<rect x="581.0" y="213.0" width="70.0" height="28.0" rx="0" fill="#3aa0d8" stroke="#111" stroke-width="1.4"/>
+<text x="616.0" y="232.6" font-family="DejaVu Sans, Arial" font-size="8" text-anchor="middle" fill="#222" font-weight="bold">CY1</text>
+<rect x="672.0" y="108.0" width="210.0" height="91.0" rx="0" fill="#c9c9c9" stroke="#111" stroke-width="1.4"/>
+<text x="777.0" y="150.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">radiator HS2 (D2)</text>
+<rect x="735.0" y="188.5" width="70.0" height="31.5" rx="0" fill="#222" stroke="#111" stroke-width="1.4"/>
+<text x="770.0" y="248.0" font-family="DejaVu Sans, Arial" font-size="10" text-anchor="middle" fill="#222" font-weight="bold">D2</text>
+<circle cx="805.0" cy="297.0" r="54.6" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="805.0" y="304.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">C5</text>
+<circle cx="903.0" cy="297.0" r="54.6" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="903.0" y="304.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">C6</text>
+<circle cx="805.0" cy="409.0" r="54.6" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="805.0" y="416.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">C7</text>
+<circle cx="903.0" cy="409.0" r="54.6" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="903.0" y="416.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">C8</text>
+<text x="854.0" y="363.5" font-family="DejaVu Sans, Arial" font-size="7" text-anchor="middle" fill="#222" font-weight="normal">4x2700u/16V</text>
+<circle cx="791.0" cy="528.0" r="38.5" fill="#7d5a2a" stroke="#111" stroke-width="1.4"/>
+<text x="791.0" y="535.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">L2</text>
+<circle cx="882.0" cy="542.0" r="35.0" fill="#1c3f8a" stroke="#111" stroke-width="1.4"/>
+<text x="882.0" y="549.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="white" font-weight="bold">C9</text>
+<rect x="672.0" y="542.0" width="56.0" height="35.0" rx="0" fill="#111" stroke="#111" stroke-width="1.4"/>
+<text x="700.0" y="566.5" font-family="DejaVu Sans, Arial" font-size="7" text-anchor="middle" fill="white" font-weight="normal">U3</text>
+<text x="700.0" y="524.5" font-family="DejaVu Sans, Arial" font-size="7" text-anchor="middle" fill="#222" font-weight="normal">TL431, R1-R3</text>
+<rect x="924.0" y="486.0" width="28.0" height="21.0" rx="0" fill="#c0392b" stroke="#111" stroke-width="1.4"/>
+<rect x="924.0" y="521.0" width="28.0" height="21.0" rx="0" fill="#111" stroke="#111" stroke-width="1.4"/>
+<text x="938.0" y="481.09999999999997" font-family="DejaVu Sans, Arial" font-size="7" text-anchor="middle" fill="#222" font-weight="bold">+12V</text>
+<text x="938.0" y="563.0" font-family="DejaVu Sans, Arial" font-size="7" text-anchor="middle" fill="#222" font-weight="bold">0V</text>
+<text x="938.0" y="584.0" font-family="DejaVu Sans, Arial" font-size="6" text-anchor="middle" fill="#222" font-weight="normal">cablu</text>
+<polygon points="322.0,220.0 476.0,318.0 476.0,360.0 413.0,360.0 385.0,458.0 301.0,402.0" fill="#ff0000" fill-opacity="0.12" stroke="#c00" stroke-width="1.5"/>
+<text x="350.0" y="297.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#c00" font-weight="bold">bucla 1</text>
+<polygon points="749.0,311.0 756.0,220.0 798.0,220.0 798.0,290.0" fill="#ff0000" fill-opacity="0.12" stroke="#c00" stroke-width="1.5"/>
+<text x="773.5" y="269.0" font-family="DejaVu Sans, Arial" font-size="9" text-anchor="middle" fill="#c00" font-weight="bold">bucla 2</text>
+<line x1="70.0" y1="654.0" x2="959.0" y2="654.0" stroke="#333" stroke-width="1"/>
+<text x="514.5" y="685.5" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="middle" fill="#222" font-weight="bold">127</text>
+<line x1="45.5" y1="80.0" x2="45.5" y2="612.0" stroke="#333" stroke-width="1"/>
+<text x="35.0" y="346.0" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="end" fill="#222" font-weight="bold">76</text>
+<text x="984.0" y="94" font-family="DejaVu Sans, Arial" font-size="13" text-anchor="start" fill="#222" font-weight="bold">Reguli de layout:</text>
+<text x="984.0" y="111" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">1. Bucla 1 (Cbulk - T1 - Q1 - Rs) cat mai</text>
+<text x="984.0" y="128" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   mica: inductanta parazita -&gt; varfuri</text>
+<text x="984.0" y="145" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   pe drena, EMI.</text>
+<text x="984.0" y="162" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">2. Bucla 2 (Ns - D2 - C5..C8) cat mai mica:</text>
+<text x="984.0" y="179" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   curent de varf 32 A.</text>
+<text x="984.0" y="196" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">3. Snubber-ul langa T1/Q1, trasee scurte.</text>
+<text x="984.0" y="213" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">4. Masa: punct stea la (-) Cbulk; masa</text>
+<text x="984.0" y="230" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   semnalului UC3845 separata de Rs,</text>
+<text x="984.0" y="247" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   unita intr-un singur punct.</text>
+<text x="984.0" y="264" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">5. Rf/Cf langa pinul ISENSE (pin 3).</text>
+<text x="984.0" y="281" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">6. Izolatie intarita primar-secundar:</text>
+<text x="984.0" y="298" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   distanta de fuga &gt;= 8 mm, fanta sub</text>
+<text x="984.0" y="315" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   U2; CY1 si T1 peste bariera.</text>
+<text x="984.0" y="332" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">7. Radiatoarele HS1 (primar) si HS2</text>
+<text x="984.0" y="349" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   (secundar) separate electric.</text>
+<text x="984.0" y="366" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">8. Trasee de 7.5 A: latime &gt;= 4 mm</text>
+<text x="984.0" y="383" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   (70 um) + cositorire; cablu de</text>
+<text x="984.0" y="400" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   iesire lipit direct (cf. PS100).</text>
+<text x="984.0" y="417" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">9. Nodul DRAIN: suprafata minima</text>
+<text x="984.0" y="434" font-family="DejaVu Sans, Arial" font-size="11" text-anchor="start" fill="#222" font-weight="normal">   (dV/dt mare -&gt; zgomot capacitiv).</text></svg>

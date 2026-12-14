@@ -1,0 +1,10 @@
+* Model comportamental TL431 (referinta reglabila 2.495 V)
+* K = catod, A = anod, REF = intrarea de referinta
+* Castig in bucla deschisa 60 dB, pol la ~1 kHz (GBW ~ 1 MHz)
+.subckt TL431 K A REF
+B1 A N1 I=1m*(V(REF,A)-2.495)
+R1 N1 A 1Meg
+C1 N1 A 160p
+B2 K A I=limit(V(N1,A)*10m, 0, 100m)*limit(V(K,A)-1, 0, 1) + 50u*limit(V(K,A), 0, 1)
+C2 K A 10p
+.ends TL431

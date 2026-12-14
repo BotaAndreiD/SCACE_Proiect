@@ -1,0 +1,23 @@
+Parametru;Conditii;Specificatie;Simulare;Rezultat
+Tensiune de iesire;150VAC, 7.5 A;12 V +/-5%;12.022 V;TRECUT
+Riplu iesire (Vpp);150VAC, 7.5 A;< 120 mVpp;10 mVpp;TRECUT
+Randament;150VAC, 90 W;> 70% (impus 80%);86.9 %;TRECUT
+Vds maxim MOSFET;150VAC, 7.5 A;< 650 V (rezerva);355 V;TRECUT
+Curent de varf primar;150VAC, 7.5 A;< 1V/Rs = 4.55 A;3.87 A;TRECUT
+Tensiune de iesire;230VAC, 7.5 A;12 V +/-5%;12.022 V;TRECUT
+Riplu iesire (Vpp);230VAC, 7.5 A;< 120 mVpp;9 mVpp;TRECUT
+Randament;230VAC, 90 W;> 70% (impus 80%);87.8 %;TRECUT
+Vds maxim MOSFET;230VAC, 7.5 A;< 650 V (rezerva);468 V;TRECUT
+Curent de varf primar;230VAC, 7.5 A;< 1V/Rs = 4.55 A;3.87 A;TRECUT
+Tensiune de iesire;264VAC, 7.5 A;12 V +/-5%;12.022 V;TRECUT
+Riplu iesire (Vpp);264VAC, 7.5 A;< 120 mVpp;8 mVpp;TRECUT
+Randament;264VAC, 90 W;> 70% (impus 80%);88.0 %;TRECUT
+Vds maxim MOSFET;264VAC, 7.5 A;< 650 V (rezerva);516 V;TRECUT
+Curent de varf primar;264VAC, 7.5 A;< 1V/Rs = 4.55 A;3.87 A;TRECUT
+Reglaj de retea;150 -> 264 VAC, 7.5 A;< 0.1%;0.000 %;TRECUT
+Reglaj de sarcina;230 VAC, gol -> 7.5 A;< 1%;0.097 %;TRECUT
+Reglaj dinamic (scadere);3.75 -> 7.5 A, 1 A/us;dV < 2%;0.84 %;TRECUT
+Reglaj dinamic (crestere);7.5 -> 3.75 A, 1 A/us;dV < 2%;0.87 %;TRECUT
+Curent de inrush;230 VAC, pornire la rece;< 30 A;21.0 A;TRECUT
+Depasire la pornire;230 VAC, 1.6 ohm;fara OVP (< 15 V);12.61 V;TRECUT
+Scurtcircuit;230 VAC;hiccup, < 8 A mediu;6.79 A mediu (T = 60 ms);TRECUT
